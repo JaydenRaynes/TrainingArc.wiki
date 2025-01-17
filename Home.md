@@ -1,1 +1,3 @@
 Welcome to the TrainingArc wiki!
+
+This app is focused towards people that struggle with finding the motivation to workout and people that have interest in japanese animation shows.  In order to accomplish this, we aim to give users the option to choose their favorite action anime and create workouts based on the anime. This is meant to help the user avoid any stress about working out as this removes the anxiety of creating a workout plan before heading to the gym. Additionally, we also allow the ability to find and add friends on the app who share the same anime and can either workout together or challenge each other on who can become the “strongest”.
