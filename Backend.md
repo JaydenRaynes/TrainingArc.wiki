@@ -1,0 +1,1 @@
+Our backend uses a javascript server that can establish a connection between different APIs, which 
