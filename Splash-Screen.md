@@ -39,3 +39,40 @@ To integrate Lottie animations in React Native, install:
 * Smooth cinematic transition during login.
 * Prevents sudden page jumps by delaying the navigation until the animation is done.
 * Engaging UI element that makes login feel more dynamic.
+
+```tsx
+import { View } from "react-native";
+import React, { useEffect, useRef } from "react";
+import LottieView from "lottie-react-native";
+import { useRouter, useLocalSearchParams } from "expo-router";
+
+const AnimationScreen: React.FC = () => {
+  const animation = useRef<LottieView>(null);
+  const router = useRouter();
+  const { nextScreen } = useLocalSearchParams();
+
+  useEffect(() => {
+    const destination = Array.isArray(nextScreen) ? nextScreen[0] : nextScreen || "/(tabs)/explore";
+
+    // Wait 5 seconds, then navigate to next screen
+    const timer = setTimeout(() => {
+      router.push(destination);
+    }, 5000);
+
+    return () => clearTimeout(timer); // Cleanup timer
+  }, [nextScreen]);
+
+  return (
+    <View style={{ flex: 1, alignItems: "center", justifyContent: "center", backgroundColor: "#061E44" }}>
+      <LottieView
+        autoPlay
+        loop={false} // Stop animation after playing once
+        ref={animation}
+        style={{ width: 300, height: 300 }}
+        source={require("../../assets/videos/Animation.json")}
+      />
+    </View>
+  );
+};
+
+export default AnimationScreen;
