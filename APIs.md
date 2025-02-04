@@ -20,7 +20,7 @@ API Ninja is a platform that provides access to various APIs, including a compre
 In this app, the API Ninja API is used to fetch data about exercises. This allows you to explore exercises with detailed descriptions, instructional steps, and information on the muscles each exercise targets. You can search, view, and interact with a variety of exercise data directly within the app.
 
 
-API Ninja provides the foundation for exercise-related features in our app. It enables the app to present an expansive list of exercises, each with vital details that you can browse and learn from. This allows you to plan workouts, get recommendations, and improve your fitness journey directly from within the app.
+API Ninja provides the foundation for exercise-related features in our app. It enables the app to present an expansive list of exercises, each with vital details that you can browse and learn from. This allows you to plan workouts, get recommendations, and improve your fitness journey directly from within the app. For more information about the services that API Ninja can provide, you can visit https://www.api-ninjas.com/
 
 # **Google Maps API**
 The Google Maps API is a robust and widely-used platform that enables developers to embed interactive maps and geolocation services into web and mobile applications. It provides various functionalities such as geolocation, map rendering, and spatial analytics.
@@ -37,4 +37,4 @@ User and Gym Markers: The API places markers on the map, representing both your 
 Zooming and Centering: The Google Maps API allows the map to automatically zoom in and center on the selected gym, offering a more detailed view when you interact with a gym marker.
 
 
-The Google Maps API provides the geographic backbone of our app, allowing you to interact with a map, find nearby gyms, and explore locations. This makes the app highly location-aware and provides a seamless experience for users to find gyms and navigate to them.
+The Google Maps API provides the geographic backbone of our app, allowing you to interact with a map, find nearby gyms, and explore locations. This makes the app highly location-aware and provides a seamless experience for users to find gyms and navigate to them. For more information about the Google Maps API, you can visit https://developers.google.com/maps
