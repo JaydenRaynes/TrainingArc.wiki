@@ -1,9 +1,9 @@
 Our application uses a variety of APIs for various applications. Below is a list of APIs that we have currently integrated into Training Arc
 
-## **Firebase API**
+# **Firebase API**
 Firebase is a comprehensive mobile and web application development platform that provides backend services such as real-time databases, authentication, and cloud functions. It is widely used for its scalability, ease of use, and seamless integration with both iOS and Android applications.
 
-# Role in the App:
+## Role in the App:
 Authentication: Firebase Authentication handles user sign-ins, supporting email/password, Google, and other authentication methods. This ensures secure login functionality and user management.
 
 Firestore Database: Firebase Firestore stores user-specific data, such as gym preferences, locations, and other settings. This enables the app to persist user data across sessions and devices.
@@ -13,19 +13,19 @@ Real-time Data Sync: Firestore automatically syncs data in real-time, so when yo
 
 Firebase is essential for managing your data, including your gym preferences and authentication. By syncing data across devices in real-time, it enhances your experience and ensures data consistency. For more information on Firebase and its capabilities, you can visit https://firebase.google.com/
 
-## **API Ninja**
+# **API Ninja**
 API Ninja is a platform that provides access to various APIs, including a comprehensive database of exercises. It offers APIs that give detailed information on a wide range of exercises, including their type, muscle groups targeted, and more.
 
-# Role in the App:
+## Role in the App:
 In this app, the API Ninja API is used to fetch data about exercises. This allows you to explore exercises with detailed descriptions, instructional steps, and information on the muscles each exercise targets. You can search, view, and interact with a variety of exercise data directly within the app.
 
 
 API Ninja provides the foundation for exercise-related features in our app. It enables the app to present an expansive list of exercises, each with vital details that you can browse and learn from. This allows you to plan workouts, get recommendations, and improve your fitness journey directly from within the app.
 
-## **Google Maps API**
+# **Google Maps API**
 The Google Maps API is a robust and widely-used platform that enables developers to embed interactive maps and geolocation services into web and mobile applications. It provides various functionalities such as geolocation, map rendering, and spatial analytics.
 
-# Role in the App:
+## Role in the App:
 The Google Maps API plays a critical role in providing location-based services in our app:
 
 Map Rendering: It is used to render the interactive map where you can see their current location and nearby gyms.
