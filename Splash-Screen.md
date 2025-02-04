@@ -35,3 +35,7 @@ To integrate Lottie animations in React Native, install:
      * Redirects to the correct screen after animation ends.
 ![image](https://github.com/user-attachments/assets/b726c6fd-284a-44c0-9aa8-c1c32760605b)
 
+## UX Improvements
+* Smooth cinematic transition during login.
+* Prevents sudden page jumps by delaying the navigation until the animation is done.
+* Engaging UI element that makes login feel more dynamic.
