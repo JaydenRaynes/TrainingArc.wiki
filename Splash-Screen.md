@@ -16,3 +16,22 @@ In the TrainingArc app, a Lottie animation is used as a splash screen during log
 * The Lottie animation plays for 5 seconds.
 * After completion, the user is redirected based on their login state.
 
+##  Dependencies
+To integrate Lottie animations in React Native, install:
+* npm install lottie-react-native
+* npm install lottie-ios
+
+## Implementation
+1. Modify Login.tsx to Trigger the Animation Screen
+   Instead of directly navigating to the home screen, we first send the user to the animation screen.
+![image](https://github.com/user-attachments/assets/b03de20a-b29e-49c0-9266-e56d4a707c84)
+   * Instead of going directly to the main screen, the user is first sent to /Animation/animation.
+   * The nextScreen parameter determines whether they go to the biometrics page or dashboard after 
+     animation.
+2. Implement the Animation Screen 
+    This screen plays the Lottie animation and then navigates to the correct screen.
+     * Displays the animation for 5 seconds.
+     * Uses useLocalSearchParams to determine the next screen (either /(tabs)/explore or /biometrics).
+     * Redirects to the correct screen after animation ends.
+![image](https://github.com/user-attachments/assets/b726c6fd-284a-44c0-9aa8-c1c32760605b)
+
