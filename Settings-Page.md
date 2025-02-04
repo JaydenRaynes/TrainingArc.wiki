@@ -29,3 +29,18 @@ The Settings Page is structured using React Native and utilizes:
 * React Native Reanimated for dropdown animations.
 * Expo DateTimePicker for scheduling notifications.
 * React Navigation for navigation between settings.
+
+# How to Use
+✅ Enable Dark Mode
+Navigate to App Preferences.
+Toggle the Dark Mode switch.
+The UI updates immediately.
+✅ Set Notification Time
+Navigate to Notification Settings.
+Enable notifications.
+Select notification time using the DateTime Picker.
+✅ Change Password
+Go to Privacy & Security.
+Tap Change Password.
+Enter old and new passwords.
+Tap Confirm.
