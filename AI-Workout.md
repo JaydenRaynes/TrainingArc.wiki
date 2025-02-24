@@ -5,6 +5,9 @@ This feature generates personalized workout plans based on user preferences, bio
 The backend handles requests to OpenAI API to generate workouts.
 It uses POST method the endpoint is /generate-workout
 
+![image](https://github.com/user-attachments/assets/051eb2bd-1904-4e34-a2a8-3ba25ac002ac)
+
+
 ### Request Body
 {
   "age": 22,
