@@ -29,7 +29,7 @@ Authorization	Bearer YOUR_API_KEY
 Body Parameters
 The request body should include user details in JSON format.
 
-json
+'''json
 Copy
 Edit
 {
@@ -74,15 +74,16 @@ Edit
     ]
   }
 }
+'''
 Response Format
 The response contains the AI-generated workout plan.
 
-json
+'''json
 Copy
 Edit
 {
   "workoutPlan": "### Day 1: Strength Training\n- **Warm-up**: 5 min treadmill walk\n- **Squats**: 3 sets of 10 reps\n- **Bench Press**: 3 sets of 8 reps\n- **Deadlifts**: 3 sets of 6 reps\n\n### Day 2: Active Recovery\n- **Yoga Stretching**\n- **Foam Rolling**\n- **Light Cardio**\n..."
-}
+}'''
 How It Works
 The user inputs their biometrics, preferences, and gym equipment availability in the front-end.
 This data is sent to the /generate-workout API.
