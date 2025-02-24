@@ -1,7 +1,7 @@
-# Generating Workouts
+## Generating Workouts
 This page documents how the Workout Generation feature works in the TrainingArc application. This feature utilizes OpenAI's API to generate personalized workout plans based on user preferences, biometrics, and gym equipment availability.
 
-Overview
+# Overview
 The Workout Generation API takes user input (such as fitness level, injuries, workout goals, and gym equipment) and generates a structured workout plan tailored to their needs.
 
 This is achieved by sending a structured request to OpenAI's GPT model, which then returns a 7-day workout plan in a readable format.
@@ -87,15 +87,16 @@ fetch('/generate-workout', {
 - If a user has a disability (e.g., no legs), all workouts involving leg movement (e.g., squats, running) will be omitted.
 
 ## Customization & Enhancements
-If a user has injuries (e.g., "torn ACL"), exercises involving affected body parts should be strictly excluded.
-Users with disabilities (e.g., "wheelchair user") should not receive workouts involving standing movements.
-Equipment availability at the gym should influence generated exercises.
-##Future Improvements
-Allow users to provide feedback on AI-generated workouts.
-Enhance personalization with more detailed movement preferences (e.g., "No overhead exercises").
-Store user history to track workout progress over time.
+- If a user has injuries (e.g., "torn ACL"), exercises involving affected body parts should be strictly excluded.
+- Users with disabilities (e.g., "wheelchair user") should not receive workouts involving standing movements.
+- Equipment availability at the gym should influence generated exercises.
 
-## Related Pages
-[Setting Up OpenAI API](https://github.com/JaydenRaynes/TrainingArc/wiki/Setting-Up-OpenAI-API)
-[API Reference](https://github.com/JaydenRaynes/TrainingArc/wiki/API-Reference)
-[Handling User Preferences](https://github.com/JaydenRaynes/TrainingArc/wiki/Handling-User-Preferences)
+## Future Improvements
+- Allow users to provide feedback on AI-generated workouts.
+- Enhance personalization with more detailed movement preferences (e.g., "No overhead exercises").
+- Store user history to track workout progress over time.
+
+## For more information:
+- [Setting Up OpenAI API](https://github.com/JaydenRaynes/TrainingArc/wiki/Setting-Up-OpenAI-API)
+- [API Reference](https://github.com/JaydenRaynes/TrainingArc/wiki/API-Reference)
+- [Handling User Preferences](https://github.com/JaydenRaynes/TrainingArc/wiki/Handling-User-Preferences)
