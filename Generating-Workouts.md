@@ -30,8 +30,6 @@ Body Parameters
 The request body should include user details in JSON format.
 
 '''json
-Copy
-Edit
 {
   "age": 25,
   "gender": "Male",
