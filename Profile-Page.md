@@ -25,3 +25,8 @@ The Profile Page allows users to:
  * joined date
 
  * location field (which can be changed to show saved gym instead)
+
+# Profile Picture Upload
+* Users can tap on the profile image to choose a new photo from their gallery.
+
+* The photo is uploaded locally and the photoURL is updated in Firestore.
