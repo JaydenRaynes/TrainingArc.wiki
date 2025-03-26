@@ -1,4 +1,4 @@
-# Purpose:
+> # Purpose:
 The Profile Page allows users to:
 
 * View their personal details (name, email, etc.)
@@ -14,14 +14,14 @@ The Profile Page allows users to:
 * Fetches user data from Firestore on component load.
 * Retrieves:
 
-* * name
+ * name
 
-* * username
+ * username
 
-* * email (from Firebase Auth)
+ * email (from Firebase Auth)
 
-1. 1. photoURL (defaults to avatar if not present)
+ * photoURL (defaults to avatar if not present)
 
-joined date
+ * joined date
 
-location field (which can be changed to show saved gym instead)
+ * location field (which can be changed to show saved gym instead)
