@@ -12,9 +12,9 @@ The Profile Page allows users to:
 # Component Logic:
   useEffect()
 * Fetches user data from Firestore on component load.
-* Retrieves:
+## Retrieves:
 
- * name
+ ** name
 
  * username
 
