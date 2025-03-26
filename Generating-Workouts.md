@@ -90,6 +90,8 @@ fetch('/generate-workout', {
 - If a user has injuries (e.g., "torn ACL"), exercises involving affected body parts should be strictly excluded.
 - Users with disabilities (e.g., "wheelchair user") should not receive workouts involving standing movements.
 - Equipment availability at the gym should influence generated exercises.
+- If there is an exercise that the user does not like, then the user has the ability to edit each individual workout from the generated list
+- The user can now save the workout to their profile
 
 ## Future Improvements
 - Allow users to provide feedback on AI-generated workouts.
