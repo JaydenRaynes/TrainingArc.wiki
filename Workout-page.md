@@ -15,3 +15,5 @@ This page uses react native and some utilities to function:
 * Firebase to pull user information for saved splits and save completed workouts
 * "date-fns" module to get devices date/time data and properly format it
 * React Native bouncy checkbox module for checking off completed workouts 
+![image](https://github.com/user-attachments/assets/d5271a0a-e1f7-4e14-8c41-ccfd5c1519e2)
+
