@@ -1,5 +1,3 @@
-The questionnaire will serve as a form the user fills out in order for the app to try an create a recommendation and plan for the user.
+The questionnaire has been merged with the biometrics page. 
 
-Currently not connected to backend. Final format is up for change and evaluation from team. 
-
-Utilizes multiple text fields for user input and a submit button.
+Gives a brief list of questions that new users will answer that will then be used to generate workout plans for them. 
