@@ -46,6 +46,7 @@ This screen uses OpenAI's API to generate workout routines based on the user's p
     }
   ]
 }
+```
 
 // Convert YYYY-MM-DD to MM-DD-YYYY
 const formatDate = (rawDate: string): string => {
