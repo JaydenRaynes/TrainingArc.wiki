@@ -14,6 +14,8 @@ The workout page will display the current days workout plan saved in splits and 
 This page uses react native and some utilities to function:
 * Firebase to pull user information for saved splits and save completed workouts
 * "date-fns" module to get devices date/time data and properly format it
+![image](https://github.com/user-attachments/assets/d5271a0a-e1f7-4e14-8c41-ccfd5c1519e2)
+
 
 ## Saving Workouts
 Overview
@@ -26,5 +28,4 @@ Ensure all fields are validated (e.g., weight, sets, and reps are numeric).
 Convert any 0 weights to indicate "Body Weight" on display.
 Save to Firestore using the user ID and a timestamp or custom workout name as the document key.
 * React Native bouncy checkbox module for checking off completed workouts 
-![image](https://github.com/user-attachments/assets/d5271a0a-e1f7-4e14-8c41-ccfd5c1519e2)
 
